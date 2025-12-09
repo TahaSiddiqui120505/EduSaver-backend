@@ -197,4 +197,5 @@ You will get all the links that are related to the project below-
 ## Acknowledgement
 We would like to thank the [Developer students Club VJTI](https://github.com/DSC-VJTI) and [Community of Coders](https://github.com/CommunityOfCoders) for organizing the SKILL UP 2.0 Program. We also would like to thank [Harshil Doshi](https://github.com/Harshil333) for mentoring us during the whole project.
 #   B o o k R e s a l e  
+ #   B o o k R e s a l e  
  
