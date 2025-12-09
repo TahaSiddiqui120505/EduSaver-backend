@@ -1,3 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add this to a global CSS file, e.g., index.css or app.css */
+.about-wrapper {
+  perspective: 1000px !important;
+}
+.about-card--large {
+  transform-style: preserve-3d !important;
+}
+
+/* Remove these after you find and fix the conflicting style */
+
 body {
   background-attachment: fixed;
   background-size: contain;

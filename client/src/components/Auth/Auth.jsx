@@ -40,6 +40,8 @@ import Fade from "react-reveal/Fade";
 import VerifyEmail from "../VerifyEmail/VerifyEmail";
 import { sendVerifyMail } from "../../actions/auth";
 
+const googleClientId = process.env.REACT_APP_GOOGLE_CLIENT_ID;
+
 const initialState = {
   firstName: "",
   lastName: "",
@@ -341,7 +343,7 @@ const Auth = () => {
             ) : null}
             <form className={classes.form} onSubmit={handleSubmit}>
               <GoogleLogin
-                clientId="466345532266-vvuivtauk0h4b7b1um3sjlgac56sghsb.apps.googleusercontent.com"
+                clientId={googleClientId} 
                 render={(renderProps) => (
                   <Box align="center">
                     <Button

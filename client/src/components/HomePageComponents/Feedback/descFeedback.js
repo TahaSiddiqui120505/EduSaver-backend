@@ -1,38 +1,39 @@
 var items = [
   {
-    name: "Harshil Doshi",
+    name: "Aarav Mehta",
     feedback:
-      "BookXchanger provides the best deals on books. The books hardly look used and are in great condition. An extraordinary website devoted to books.",
+      "EduSaver made it so easy to find exactly what I was looking for. The books arrived in excellent condition, and the whole process was smooth and fast.",
   },
   {
-    name: "Sagar Mude",
+    name: "Riya Kapoor",
     feedback:
-      "I adore the variety of books that BookXchanger provides. Cracking open an old edition of a book to find a signature, library stamp, note, or doodle makes me smile. I wish I could show you the look on someone's face when I show them your website. Cheap books! Vintage books! Environmental and humanitarian causes! Truly a gift.",
+      "I love the curated collection of books on this site. Each purchase feels personal, and the platform makes buying second-hand books enjoyable and trustworthy.",
   },
   {
-    name: "Vedant Mondkar",
+    name: "Ishan Sharma",
     feedback:
-      "Great deals on awesome books.  Love the fact that one can buy books that have been read by many others. Have loved reading the books I have bought from this website.",
+      "Finding used engineering books has never been simpler. Affordable, reliable, and well-organized – EduSaver is a lifesaver for students like me.",
   },
   {
-    name: "Vishal Dange",
+    name: "Nisha Patel",
     feedback:
-      "Good website. I was able to find many books on my areas of interest, at a reasonable price.",
+      "The variety and quality of books here is impressive. I was able to get textbooks I needed at a fraction of the price without any hassle.",
   },
   {
-    name: "Mohak Chandani",
+    name: "Karan Singh",
     feedback:
-      "Best!!!! What else could a reader need? A Bookstore that has offers books at a price that fits their budget.",
+      "Fantastic service! The website is easy to navigate, and the books arrive quickly and in great shape. Highly recommended for book lovers.",
   },
   {
-    name: "Shashank Pagrut",
+    name: "Meera Joshi",
     feedback:
-      "Don't just read this review, just try them out and you'll automatically fall in love with the way the provide almost everything a reader could desire apart from a cup of coffee.",
+      "I am genuinely impressed by how reliable EduSaver is. Every order I’ve made has been smooth, and the books are always in very good condition.",
   },
   {
-    name: "Vedant Mankar",
+    name: "Aditya Verma",
     feedback:
-      "An excellent website to shop a variety of genres and types of books, in new as well as used conditions.",
+      "A wonderful platform for students and readers. The range of books and notes available is excellent, and the prices are unbeatable.",
   },
 ];
+
 export default items;

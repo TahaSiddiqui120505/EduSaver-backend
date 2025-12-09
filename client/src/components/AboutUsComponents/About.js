@@ -1,9 +1,8 @@
 import React from "react";
-import Description from "./Description/Description.js";
-import Feature from "./Features/Feature.js";
-import DevelopedBy from "./DevelopedBy/DevelopedBy.js";
+import Description from "./Description/Description.jsx";
+import Feature from "./Features/Feature.jsx";
 import useStyles from "./styles.js";
-import ContactForm from "./ContactForm/contactform.js";
+import ContactForm from "./ContactForm/ContactUs.jsx";
 import { useHistory } from "react-router-dom";
 import ArrowBackIcon from "@material-ui/icons/ArrowBack";
 
@@ -20,7 +19,6 @@ const About = () => {
       <div style={{ background: "e85a4f" }}>
         <Description />
         <Feature />
-        <DevelopedBy />
         <ContactForm />
       </div>
     </>

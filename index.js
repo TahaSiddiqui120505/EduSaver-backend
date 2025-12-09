@@ -17,18 +17,18 @@ if (typeof window === "undefined") {
 connectDB();
 
 app.get("/", (req, res) => {
-  res.send("This is Bookxchanger");
+  res.send("This is EduSaver");
 });
 
 app.use((req, res, next) => {
-  res.append("Access-Control-Allow-Origin", "https://bookxchanger.netlify.app");
+  res.append("Access-Control-Allow-Origin", "http://localhost:3000");
   res.append("Access-Control-Allow-Methods", "GET,PUT,POST,DELETE,PATCH");
   res.append(
     "Access-Control-Allow-Headers",
     "authorization,Content-Type,origin, x-requested-with"
   );
   res.append("Access-Control-Allow-Credentials", "true");
-  res.append("Origin", "https://bookxchanger.netlify.app");
+  res.append("Origin", "http://localhost:3000");
   res.append("Access-Control-Max-Age", "86400");
   next();
 });
@@ -46,7 +46,7 @@ var server = app.listen(PORT, () =>
 
 options = {
   cors: true,
-  origins: ["https://bookxchanger.netlify.app:5000"],
+  origins: ["http://localhost:3000"],
 };
 const io = require("socket.io")(server, options);
 
