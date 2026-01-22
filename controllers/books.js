@@ -64,9 +64,9 @@ exports.addToWishList = async (req, res) => {
 
   try {
     const book = await Book.findById(id);
-    const userId = book.wishListedBy.findIndex(
-      (id) => id === String(req.userId)
-    );
+const userId = book.wishListedBy.findIndex(
+  (id) => id.toString() === req.userId.toString() 
+);
 
     if (userId == -1) {
       book.wishListedBy.push(req.userId);
@@ -76,7 +76,11 @@ exports.addToWishList = async (req, res) => {
       );
     }
 
-    const updatedBook = await Book.findByIdAndUpdate(id, book, { new: true });
+const updatedBook = await Book.findByIdAndUpdate(
+  id, 
+  { ...book, updatedAt: new Date().toISOString() },
+  { new: true }
+);
     return res.json(updatedBook);
   } catch (err) {
     return res.status(500).json({ msg: "Something went wrong on Server.." });
@@ -107,7 +111,12 @@ exports.deleteaBook = async (req, res) => {
     if (!mongoose.Types.ObjectId.isValid(id))
       return res.status(404).json({ msg: `No Book with id:${id}` });
 
-    await Book.findByIdAndRemove(id);
+    const book = await Book.findById(id);
+    if (book.owner.toString() !== req.userId.toString()) {
+      return res.status(403).json({ msg: "Unauthorized" });
+    }
+
+    await Book.findByIdAndDelete(id);
     return res.status(204).json({ msg: "Book Deleted Successfully" });
   } catch (err) {
     return res.status(500).json({ msg: "Something went wrong on Server.." });

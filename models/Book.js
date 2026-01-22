@@ -9,12 +9,12 @@ const BookSchema = mongoose.Schema({
     type: String,
     required: true,
   },
-  wishListedBy: [
-    {
-      type: [mongoose.Schema.Types.ObjectId],
-      ref: "User",
-    },
-  ],
+wishListedBy: [
+  {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: "User",
+  },
+],
   isSold: {
     type: Boolean,
     default: false,

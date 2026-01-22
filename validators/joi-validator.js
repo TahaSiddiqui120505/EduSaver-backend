@@ -39,7 +39,6 @@ const postBookValidator = joi.object({
   mrp: joi.number().required(),
   selectedFile: joi.string().required(),
   author: joi.string().required(),
-  bookName: joi.string().required(),
   tags: joi.array().required(),
   noOfPages: joi.number().required(),
   edition: joi.string().required(),
